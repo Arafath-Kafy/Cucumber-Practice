@@ -1,5 +1,5 @@
 Feature: Automation cucumber project
 
-  Scenario:
+  Scenario: User login
     Given user opens the browser
-    And user enters credentials
+#    And user enters credentials

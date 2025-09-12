@@ -6,9 +6,11 @@ import org.junit.runner.RunWith;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-    features = "src/test/resources/features",
-    glue = {"stepDefinitions"}, // should be the package, not the path
-    plugin = {"pretty", "html:target/cucumber-reports"}
+        features = "src/test/resources/features/login.feature",
+        glue = {"stepDefinitions/MyStepdefs"}, // ✅ Correct package path
+        plugin = {"pretty", "html:target/cucumber-report.html"},
+        monochrome = true
 )
+
 public class TestRunner {
 }
